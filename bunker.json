@@ -11,5 +11,10 @@
   "added": "",
   "fixed": "",
   "date": "2026-12-04",
-  "vt": null
+  "vt": {
+    "malicious": 0,
+    "suspicious": 0,
+    "total": 66,
+    "date": "2026-12-04"
+  }
 }
