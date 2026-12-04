@@ -1,20 +1,15 @@
 {
-  "code": 12,
-  "name": "1.12",
+  "code": 14,
+  "name": "1.14",
   "channel": "release",
-  "apk": "https://github.com/arbuzik2213/bunker-store/releases/download/bunker-12/Bunker-1.12.apk",
-  "size": 15866568,
-  "sha256": "71de97daedd60db5f4c421cbfa0e3e0e3e7f80c8a4db4752edb395f75b4bbd47",
+  "apk": "https://github.com/arbuzik2213/bunker-store/releases/download/bunker-14/Bunker-1.14.apk",
+  "size": 15883028,
+  "sha256": "2037e4e86a60064ddcc97c7a3bf4c092408e3a7c52eb073a7f5b70f4c5566348",
   "minSdk": 26,
   "maxSdk": 0,
-  "whatsNew": "Большие игры не надо загружать с телефона: «Взять сборку с GitHub». Описание приложения на русском и английском",
+  "whatsNew": "Исправлена ошибка сборки",
   "added": "",
   "fixed": "",
   "date": "2026-12-04",
-  "vt": {
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 66,
-    "date": "2026-12-04"
-  }
+  "vt": null
 }
