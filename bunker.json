@@ -1,0 +1,20 @@
+{
+  "code": 10,
+  "name": "1.10",
+  "channel": "release",
+  "apk": "https://github.com/arbuzik2213/bunker-store/releases/download/bunker-10/Bunker-1.10.apk",
+  "size": 15866564,
+  "sha256": "eee35ff23a9a6c2fe5e973255864740f0d9d5be278a69665fbcd2eb7021cd20b",
+  "minSdk": 26,
+  "maxSdk": 0,
+  "whatsNew": "Bunker updates itself from GitHub: every build is released to bunker-store with a VirusTotal check; versions 1.N",
+  "added": "",
+  "fixed": "",
+  "date": "2026-12-04",
+  "vt": {
+    "malicious": 0,
+    "suspicious": 0,
+    "total": 66,
+    "date": "2026-12-04"
+  }
+}
