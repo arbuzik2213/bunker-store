@@ -1,3 +1,22 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "id": "app-polka",
+      "package": "app.polka",
+      "name": "Полка",
+      "description": "Сама Полка. Отсюда же она и обновляется.",
+      "icon": "media/app-polka/icon-1.png",
+      "screenshots": [],
+      "versions": [
+        {
+          "name": "1.0.3",
+          "code": 3,
+          "apk": "https://github.com/arbuzik2213/polka-store/releases/download/app-polka-3/app-polka-1.0.3.apk",
+          "size": 11398584,
+          "notes": "Первая версия",
+          "date": "2026-12-04"
+        }
+      ]
+    }
+  ]
 }
