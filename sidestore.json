@@ -1,0 +1,49 @@
+{
+  "name": "Bunker",
+  "identifier": "app.bunker.sidestore",
+  "subtitle": "Games and apps from Bunker",
+  "description": "Bunker's apps for iPhone. Add this source to SideStore or AltStore.\n\nПриложения Bunker для iPhone. Добавьте этот источник в SideStore или AltStore.",
+  "iconURL": "https://raw.githubusercontent.com/arbuzik2213/bunker-store/main/media/com-smillingsnaill-dummywar/icon-1796423165.png",
+  "tintColor": "#6B7045",
+  "apps": [
+    {
+      "name": "DummyWar",
+      "bundleIdentifier": "com.smillingsnaill.dummywar",
+      "developerName": "arbkrava",
+      "subtitle": "Tactical sandbox: squads, wounds, vehicles and drones",
+      "localizedDescription": "Short:\nA tactical sandbox: squad combat, wounds and field medicine, vehicles and drones. DummyWar for mobile.\n\nDescription:\nA tactical combat sandbox where every soldier is alive: they stumble, fall when hit, get wounded and wait for help.\n\nCombat. Two squads fight for capture points on Storm Point, Eastern Battle and Dead Ground. Command your squad, take control of any soldier, or watch the battle as an observer.\n\nWounds and medicine. A hit is not a health bar, it is a wound. Bandages, tourniquets, painkillers, transfusions. Drag a wounded comrade to cover and treat them before it is too late.\n\nVehicles and drones. BTR, M113, buggy and quad bike: take the wheel or the gun. FPV and bomber drones with a live camera view.\n\nMission editor. Place soldiers and vehicles, give orders and routes, save your scenario and start the battle.\n\nMade for phones:\n- touch controls: stick, swipe to look, pinch to zoom;\n- buttons can be moved, resized and made see-through;\n- English and Russian;\n- Android 7.0 and newer, 32-bit and 64-bit phones.\n\n⚠️ The game shows blood, wounds and death. Everything in it is fiction and does not depict any real war.\n\nMobile port by arbkrava. Original game by its developers.\n\n— — —\n\nКоротко:\nТактическая песочница: бой отрядов, ранения и полевая медицина, техника и дроны. Мобильная версия DummyWar.\n\nОписание:\nТактическая боевая песочница, где каждый боец живой: спотыкается, падает от попаданий, получает ранения и ждёт помощи.\n\nБой. Два отряда сражаются за точки на картах Storm Point, «Восточная битва» и «Мёртвая земля». Командуйте отрядом, берите под управление любого бойца или наблюдайте за боем со стороны.\n\nРанения и медицина. Попадание — это не полоска здоровья, а рана. Бинты, жгуты, обезболивающее, переливание. Оттащите раненого товарища в укрытие и окажите помощь, пока не поздно.\n\nТехника и дроны. БТР, M113, багги и квадроцикл: садитесь за руль или за пулемёт. FPV-дроны и дроны-бомбардировщики — с видом с камеры.\n\nРедактор миссий. Расставьте бойцов и технику, задайте приказы и маршруты, сохраните свой сценарий и запустите бой.\n\nСделано для телефона:\n- сенсорное управление: джойстик, свайп для обзора, щипок для зума;\n- кнопки можно двигать, менять их размер и прозрачность;\n- английский и русский язык;\n- Android 7.0 и новее, 32-битные и 64-битные телефоны.\n\n⚠️ В игре есть кровь, ранения и гибель. Всё в игре — вымысел и не изображает реальную войну.\n\nМобильный порт — arbkrava. Оригинальная игра — её авторы.",
+      "iconURL": "https://raw.githubusercontent.com/arbuzik2213/bunker-store/main/media/com-smillingsnaill-dummywar/icon-1796423165.png",
+      "tintColor": "#6B7045",
+      "category": "games",
+      "screenshots": [
+        "https://raw.githubusercontent.com/arbuzik2213/bunker-store/main/media/com-smillingsnaill-dummywar/shot-1796423165-1.jpg",
+        "https://raw.githubusercontent.com/arbuzik2213/bunker-store/main/media/com-smillingsnaill-dummywar/shot-1796423165-2.jpg",
+        "https://raw.githubusercontent.com/arbuzik2213/bunker-store/main/media/com-smillingsnaill-dummywar/shot-1796423165-3.jpg",
+        "https://raw.githubusercontent.com/arbuzik2213/bunker-store/main/media/com-smillingsnaill-dummywar/shot-1796423165-4.jpg",
+        "https://raw.githubusercontent.com/arbuzik2213/bunker-store/main/media/com-smillingsnaill-dummywar/shot-1796423165-5.jpg",
+        "https://raw.githubusercontent.com/arbuzik2213/bunker-store/main/media/com-smillingsnaill-dummywar/shot-1796423165-6.jpg",
+        "https://raw.githubusercontent.com/arbuzik2213/bunker-store/main/media/com-smillingsnaill-dummywar/shot-1796423165-7.jpg"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.0.6",
+          "buildVersion": "1",
+          "date": "2026-12-05",
+          "localizedDescription": "Сборка для iPhone: .ipa без подписи для SideStore / AltStore и источник sidestore.json в bunker-store",
+          "downloadURL": "https://github.com/arbuzik2213/bunker-store/releases/download/ios-com.smillingsnaill.dummywar-1/DummyWar-0.0.6-ios.ipa",
+          "size": 401796110,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "version": "0.0.6",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/arbuzik2213/bunker-store/releases/download/ios-com.smillingsnaill.dummywar-1/DummyWar-0.0.6-ios.ipa",
+      "size": 401796110
+    }
+  ],
+  "news": []
+}
