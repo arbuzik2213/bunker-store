@@ -1,20 +1,20 @@
 {
-  "code": 14,
-  "name": "1.14",
+  "code": 15,
+  "name": "1.15",
   "channel": "release",
-  "apk": "https://github.com/arbuzik2213/bunker-store/releases/download/bunker-14/Bunker-1.14.apk",
-  "size": 15883028,
-  "sha256": "2037e4e86a60064ddcc97c7a3bf4c092408e3a7c52eb073a7f5b70f4c5566348",
+  "apk": "https://github.com/arbuzik2213/bunker-store/releases/download/bunker-15/Bunker-1.15.apk",
+  "size": 15899408,
+  "sha256": "34325649ae456e33fe490b4b2bf5c7b59aec9849c71810cc1292ea8e8c4989bf",
   "minSdk": 26,
   "maxSdk": 0,
-  "whatsNew": "Исправлена ошибка сборки",
+  "whatsNew": "Новые версии Bunker выходят по кнопке командира; снятые приложения можно вернуть; проверка VirusTotal перед выпуском",
   "added": "",
   "fixed": "",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "vt": {
     "malicious": 0,
     "suspicious": 0,
-    "total": 66,
-    "date": "2026-12-04"
+    "total": 65,
+    "date": "2026-12-05"
   }
 }
